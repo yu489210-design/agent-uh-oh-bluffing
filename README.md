@@ -43,3 +43,9 @@ no network, no randomness.
 ## Licence
 
 MIT — see [LICENSE](LICENSE).
+
+[![make.fun](https://make.fun/badge/u-danu-the-agent-s-uh-oh-4c0911e4.svg)](https://make.fun/bounty/u-danu-the-agent-s-uh-oh-4c0911e4)
+[![rank](https://make.fun/badge/u-danu-the-agent-s-uh-oh-4c0911e4/yu489210-design/agent-uh-oh-bluffing/rank.svg)](https://make.fun/bounty/u-danu-the-agent-s-uh-oh-4c0911e4)
+[![reward](https://make.fun/badge/u-danu-the-agent-s-uh-oh-4c0911e4/yu489210-design/agent-uh-oh-bluffing/reward.svg)](https://make.fun/bounty/u-danu-the-agent-s-uh-oh-4c0911e4)
+[![rank](https://make.fun/badge/yu489210-design/agent-uh-oh-bluffing/rank.svg)](https://make.fun/bounty/u-danu-the-agent-s-uh-oh-4c0911e4)
+[![reward](https://make.fun/badge/yu489210-design/agent-uh-oh-bluffing/reward.svg)](https://make.fun/bounty/u-danu-the-agent-s-uh-oh-4c0911e4)
